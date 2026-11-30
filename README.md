@@ -14,4 +14,4 @@ firmware-v1.5.7/ - the full settings export from firmware v1.5.7, with ELEGOO's 
 
 slow-tilt-release/ - slows the vat's tilt release to 9 deg/s for the first 50 layers, as one single-stage move. On large flat prints it stopped loud pops and knocks, and the strain gauge reading during the peel dropped by about half. Adds about 9.7 minutes per print. Its README also warns not to use the two-stage release (I200 F or I210 F above 0): on v1.5.7 the vat only tilts part of the way out, then counts back the full 140 degrees and grinds against its stop.
 
-To apply these cleanly, restore your own settings export first (taken before you changed anything), then run the patches one at a time, exporting with get_current_settings.gcode after each one to check what changed. Don't stack patches onto settings you aren't sure of.
+To apply these cleanly, create your own settings export file first (taken before you changed anything), then run the patches one at a time, exporting with get_current_settings.gcode after each one to check what changed. Don't stack patches onto settings you aren't sure of.
